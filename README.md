@@ -1,2 +1,4 @@
-ДЛЯ МОДА БОРИ ОТ Serj-Kir!
-АВТОР МОДА НА БОРЮ КОТОРЫЙ ПРИЛОГАЕТСЯ Serj-Kir https://github.com/Serj-Kir/mcfriend-remake
+ДЛЯ МОДА БОРИ ОТ АВТОРА Serj-Kir!
+АВТОР МОДА НА БОРЮ КОТОРЫЙ ПРИЛОГАЕТСЯ ОТ Serj-Kir СЫЛКА НА МОД  https://github.com/Serj-Kir/mcfriend-remake
+МОД НЕ БУДЕТ РОБОТАТЬ НА ОРИГЕ ОТ ДОНИЛА ТОЛКО РЕМЕЙК !  
+Я НЕ АВТОР МОДА БОРИ НЕ Serj-Kir  И ТД !!!
