@@ -10,7 +10,7 @@
 - Требуется **ремейк Борьи от Serj-Kir**: https://github.com/Serj-Kir/mcfriend-remake. С оригиналом от DoNila, скорее всего, не запустится (ориг — под Fabric, тут NeoForge).
 - Пока только **NeoForge**. Порты на Fabric / Forge — если будет время.
 - Тестировалось на версии mcfriend 1.5.33.
-
+- Основная версия загрузчика **NeoForge**
 ---
 
 ### Тестирование
