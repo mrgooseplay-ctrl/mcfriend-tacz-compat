@@ -1,4 +1,4 @@
-# mcfriend TACZ Compat (прототип)
+# mcfriend TACZ Compat 
 
 Прототип совместимости: «Боря» (mcfriend) + TACZ для NeoForge 1.21.1.
 
